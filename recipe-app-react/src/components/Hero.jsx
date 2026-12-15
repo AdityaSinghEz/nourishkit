@@ -11,7 +11,7 @@ function Hero() {
                 <a href="#recipes">Recipes</a>
             </div>
             <div className="hero_image">
-                <img src="images\anh-nguyen-kcA-c3f_3FE-unsplash.jpg" alt="recipe-bowl" />
+                <img src="images/anh-nguyen-kcA-c3f_3FE-unsplash.jpg" alt="recipe-bowl" />
             </div>
         </section>
     )
