@@ -63,7 +63,6 @@ recipe-app/
 │   ├── recipes.js      # recipe data
 │   └── app.js           # rendering, filtering, search, favourites
 ├── images/
-├── pages/
 └── index.html
 ```
 
@@ -72,8 +71,8 @@ recipe-app/
 Clone the repo and open `index.html` directly in your browser — no build step required for the vanilla version.
 
 ```bash
-git clone https://github.com/AdityaSinghEz/recipe-app.git
-cd recipe-app
+git clone https://github.com/AdityaSinghEz/nourishkit.git
+cd nourishkit
 ```
 
 ## 📖 What I Learned
