@@ -1,0 +1,180 @@
+[
+  {
+    "slug": "green-protein-smoothie",
+    "title": "Green Protein Smoothie",
+    "description": "Spinach, banana and protein powder blended until smooth. You taste the fruit, not the greens.",
+    "category": "smoothie",
+    "emoji": "🥤",
+    "calories": 240, "protein": 24, "carbs": 26, "fat": 5,
+    "prepMinutes": 5, "servings": 1,
+    "tags": ["high-protein", "quick", "weight-loss", "vegetarian"],
+    "ingredients": [
+      "1 big handful of spinach",
+      "1/2 frozen banana",
+      "1 scoop (30 g) vanilla protein powder",
+      "250 ml unsweetened almond milk",
+      "1 tsp chia seeds",
+      "A few ice cubes"
+    ],
+    "steps": [
+      "Add the milk first, then the other ingredients, to the blender.",
+      "Blend for 45 seconds until completely smooth.",
+      "Pour and drink straight away."
+    ]
+  },
+  {
+    "slug": "mass-gainer-banana-shake",
+    "title": "Mass Gainer Banana Shake",
+    "description": "A thick shake of milk, oats, banana, peanut butter and protein. About 640 calories for a high-calorie day.",
+    "category": "smoothie",
+    "emoji": "🍌",
+    "calories": 640, "protein": 38, "carbs": 78, "fat": 20,
+    "prepMinutes": 5, "servings": 1,
+    "tags": ["bulking", "high-protein", "quick", "vegetarian"],
+    "ingredients": [
+      "300 ml whole milk",
+      "1 large banana",
+      "40 g rolled oats",
+      "2 tbsp peanut butter",
+      "1 scoop (30 g) protein powder",
+      "1 tbsp honey"
+    ],
+    "steps": [
+      "Blend the oats with the milk for 20 seconds so they break down.",
+      "Add the banana, peanut butter, protein powder and honey.",
+      "Blend until thick and smooth."
+    ]
+  },
+  {
+    "slug": "cherry-recovery-smoothie",
+    "title": "Cherry Recovery Smoothie",
+    "description": "Tart cherries, Greek yogurt and a little protein after a hard session. Cherries are a popular post-workout choice.",
+    "category": "smoothie",
+    "emoji": "🍒",
+    "calories": 280, "protein": 20, "carbs": 40, "fat": 4,
+    "prepMinutes": 5, "servings": 1,
+    "tags": ["recovery", "quick", "vegetarian"],
+    "ingredients": [
+      "1 cup (150 g) frozen cherries",
+      "150 g Greek yogurt",
+      "150 ml milk or coconut water",
+      "1 tbsp honey",
+      "1/2 tsp ground ginger"
+    ],
+    "steps": [
+      "Put the milk and yogurt in the blender, then add the cherries, honey and ginger.",
+      "Blend until smooth, adding a splash of water if it is too thick."
+    ]
+  },
+  {
+    "slug": "light-mango-lassi",
+    "title": "Light Mango Lassi",
+    "description": "The classic yogurt drink with ripe mango and cardamom, made with less sugar and low-fat yogurt.",
+    "category": "smoothie",
+    "emoji": "🥭",
+    "calories": 190, "protein": 9, "carbs": 32, "fat": 3,
+    "prepMinutes": 5, "servings": 1,
+    "tags": ["low-calorie", "quick", "vegetarian", "budget"],
+    "ingredients": [
+      "1 ripe mango, peeled and chopped (about 150 g)",
+      "150 g low-fat plain yogurt",
+      "100 ml cold water or milk",
+      "1/4 tsp ground cardamom",
+      "A few ice cubes"
+    ],
+    "steps": [
+      "Put everything into a blender.",
+      "Blend until frothy and serve cold."
+    ]
+  },
+  {
+    "slug": "chocolate-avocado-mousse",
+    "title": "Chocolate Avocado Mousse",
+    "description": "Ripe avocado blended with cocoa and a little maple syrup. Rich, silky and made without cream.",
+    "category": "dessert",
+    "emoji": "🍫",
+    "calories": 290, "protein": 5, "carbs": 26, "fat": 18,
+    "prepMinutes": 10, "servings": 2,
+    "tags": ["vegetarian", "quick"],
+    "ingredients": [
+      "2 ripe avocados",
+      "3 tbsp unsweetened cocoa powder",
+      "3 tbsp maple syrup",
+      "50 ml milk of your choice",
+      "1 tsp vanilla extract",
+      "A pinch of salt"
+    ],
+    "steps": [
+      "Scoop the avocado into a food processor with the other ingredients.",
+      "Blend for 1 to 2 minutes, scraping down the sides, until completely smooth.",
+      "Chill for 30 minutes before serving."
+    ]
+  },
+  {
+    "slug": "baked-cinnamon-apples",
+    "title": "Baked Cinnamon Apples",
+    "description": "Apples baked with cinnamon and raisins until soft. A warm, naturally sweet dessert with almost no fat.",
+    "category": "dessert",
+    "emoji": "🍏",
+    "calories": 170, "protein": 1, "carbs": 34, "fat": 3,
+    "prepMinutes": 25, "servings": 2,
+    "tags": ["low-calorie", "vegetarian", "weight-loss", "budget"],
+    "ingredients": [
+      "2 large apples, cored",
+      "1 tbsp raisins",
+      "1 tsp cinnamon",
+      "2 tsp honey",
+      "2 tsp chopped walnuts",
+      "2 tbsp water"
+    ],
+    "steps": [
+      "Heat the oven to 180 C and stand the apples in a small dish.",
+      "Fill each core with raisins, cinnamon, honey and walnuts, then add the water to the dish.",
+      "Bake for 20 minutes until the apples are tender."
+    ]
+  },
+  {
+    "slug": "protein-brownie-mug",
+    "title": "Protein Brownie in a Mug",
+    "description": "A gooey single-serve brownie cooked in the microwave in about 90 seconds, with 20 g of protein.",
+    "category": "dessert",
+    "emoji": "🧁",
+    "calories": 220, "protein": 20, "carbs": 20, "fat": 7,
+    "prepMinutes": 5, "servings": 1,
+    "tags": ["high-protein", "quick", "vegetarian"],
+    "ingredients": [
+      "1 scoop (30 g) chocolate protein powder",
+      "1 tbsp cocoa powder",
+      "1/2 tsp baking powder",
+      "1 egg white",
+      "2 tbsp milk",
+      "1 tbsp dark chocolate chips"
+    ],
+    "steps": [
+      "Mix the dry ingredients in a large mug.",
+      "Stir in the egg white and milk until smooth and fold in the chocolate chips.",
+      "Microwave for 60 to 90 seconds until risen but still soft in the middle."
+    ]
+  },
+  {
+    "slug": "frozen-yogurt-bark",
+    "title": "Frozen Yogurt Bark",
+    "description": "Greek yogurt spread on a tray with berries and nuts, frozen, then broken into pieces. A cold snack that feels like a treat.",
+    "category": "dessert",
+    "emoji": "🍨",
+    "calories": 160, "protein": 10, "carbs": 20, "fat": 4,
+    "prepMinutes": 10, "servings": 4,
+    "tags": ["healthy-snack", "low-calorie", "vegetarian", "high-protein"],
+    "ingredients": [
+      "400 g Greek yogurt",
+      "1 tbsp honey",
+      "1 cup mixed berries",
+      "2 tbsp chopped pistachios or almonds"
+    ],
+    "steps": [
+      "Stir the honey into the yogurt and spread it 1 cm thick on a lined tray.",
+      "Scatter the berries and nuts over the top and press them in lightly.",
+      "Freeze for at least 3 hours, then break into pieces. Keep in the freezer."
+    ]
+  }
+]
