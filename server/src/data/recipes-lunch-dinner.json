@@ -1,0 +1,303 @@
+[
+  {
+    "slug": "chicken-quinoa-bowl",
+    "title": "Chicken Quinoa Power Bowl",
+    "description": "Grilled chicken on fluffy quinoa with roasted vegetables and a lemon-tahini drizzle. A meal-prep favourite for building muscle.",
+    "category": "lunch",
+    "emoji": "🍗",
+    "calories": 490, "protein": 42, "carbs": 48, "fat": 14,
+    "prepMinutes": 25, "servings": 1,
+    "tags": ["high-protein", "bulking"],
+    "ingredients": [
+      "150 g chicken breast",
+      "1/2 cup (90 g) uncooked quinoa",
+      "1 cup mixed vegetables (broccoli, peppers, courgette)",
+      "1 tsp olive oil",
+      "1 tbsp tahini",
+      "1 tbsp lemon juice",
+      "Salt, pepper and paprika"
+    ],
+    "steps": [
+      "Cook the quinoa in twice its volume of water for 15 minutes, then fluff with a fork.",
+      "Season the chicken with salt, pepper and paprika and grill or pan-fry for 6 minutes per side.",
+      "Roast or sauté the vegetables in the oil until tender.",
+      "Whisk the tahini with lemon juice and a spoon of water. Slice the chicken and assemble the bowl."
+    ]
+  },
+  {
+    "slug": "chickpea-spinach-curry",
+    "title": "Chickpea Spinach Curry",
+    "description": "A one-pot chana saag with tomatoes, spinach and warm spices. Comforting, cheap and good for recovery days.",
+    "category": "lunch",
+    "emoji": "🍛",
+    "calories": 420, "protein": 18, "carbs": 58, "fat": 13,
+    "prepMinutes": 30, "servings": 2,
+    "tags": ["vegetarian", "budget", "recovery"],
+    "ingredients": [
+      "1 can (400 g) chickpeas, drained",
+      "200 g fresh spinach",
+      "1 onion, chopped",
+      "2 tomatoes, chopped",
+      "2 garlic cloves and 1 cm ginger, grated",
+      "1 tbsp oil",
+      "1 tsp cumin, 1 tsp coriander, 1/2 tsp turmeric, 1/2 tsp garam masala",
+      "Salt to taste"
+    ],
+    "steps": [
+      "Fry the onion in the oil until golden, then add the garlic, ginger and spices for 1 minute.",
+      "Add the tomatoes and cook for 8 minutes until soft and saucy.",
+      "Stir in the chickpeas and 150 ml water and simmer for 10 minutes.",
+      "Add the spinach, cook until wilted, and serve with rice or roti."
+    ]
+  },
+  {
+    "slug": "tuna-avocado-wrap",
+    "title": "Tuna Avocado Wrap",
+    "description": "Flaked tuna mashed with avocado and rolled up with crunchy salad. A no-cook lunch you can eat at your desk.",
+    "category": "lunch",
+    "emoji": "🌯",
+    "calories": 470, "protein": 34, "carbs": 38, "fat": 20,
+    "prepMinutes": 10, "servings": 1,
+    "tags": ["high-protein", "quick"],
+    "ingredients": [
+      "1 can (120 g) tuna in water, drained",
+      "1/2 ripe avocado",
+      "1 wholewheat tortilla",
+      "1 handful of lettuce or rocket",
+      "1/2 cucumber, sliced",
+      "1 tsp lemon juice",
+      "Salt and black pepper"
+    ],
+    "steps": [
+      "Mash the avocado with the lemon juice, salt and pepper.",
+      "Stir in the tuna.",
+      "Spread over the tortilla, add the lettuce and cucumber, then roll tightly and halve."
+    ]
+  },
+  {
+    "slug": "paneer-tikka-salad",
+    "title": "Paneer Tikka Salad",
+    "description": "Spiced grilled paneer cubes over crisp salad with a yogurt-mint dressing. A high-protein vegetarian lunch.",
+    "category": "lunch",
+    "emoji": "🥗",
+    "calories": 390, "protein": 27, "carbs": 16, "fat": 24,
+    "prepMinutes": 25, "servings": 1,
+    "tags": ["high-protein", "vegetarian", "weight-loss"],
+    "ingredients": [
+      "120 g paneer, cut into cubes",
+      "2 tbsp plain yogurt",
+      "1 tsp tikka masala spice mix",
+      "1 cup mixed salad leaves, cucumber and tomato",
+      "1/2 red onion, sliced",
+      "1 tbsp mint chutney or chopped mint",
+      "1 tsp oil"
+    ],
+    "steps": [
+      "Mix 1 tbsp yogurt with the spice mix and coat the paneer. Marinate for 15 minutes.",
+      "Pan-fry or grill the paneer in the oil until browned on all sides.",
+      "Mix the remaining yogurt with the mint to make the dressing.",
+      "Toss the salad with the onion, top with the paneer and drizzle with the dressing."
+    ]
+  },
+  {
+    "slug": "lentil-vegetable-soup",
+    "title": "Lentil Vegetable Soup",
+    "description": "A hearty red lentil soup with carrots, celery and cumin. Freezes well and costs very little per bowl.",
+    "category": "lunch",
+    "emoji": "🍲",
+    "calories": 310, "protein": 19, "carbs": 46, "fat": 5,
+    "prepMinutes": 35, "servings": 4,
+    "tags": ["vegetarian", "budget", "low-calorie", "recovery"],
+    "ingredients": [
+      "1 cup (200 g) red lentils, rinsed",
+      "1 onion, 2 carrots and 1 celery stick, diced",
+      "2 garlic cloves, minced",
+      "1 tsp cumin seeds",
+      "1 tsp oil",
+      "1 litre vegetable stock",
+      "Juice of 1/2 lemon, salt and pepper"
+    ],
+    "steps": [
+      "Soften the onion, carrot and celery in the oil for 5 minutes.",
+      "Add the garlic and cumin for 1 minute, then the lentils and stock.",
+      "Simmer for 20 to 25 minutes until the lentils break down.",
+      "Blend part of the soup if you like it thicker, then season and add the lemon juice."
+    ]
+  },
+  {
+    "slug": "egg-fried-rice",
+    "title": "Egg Fried Rice",
+    "description": "Day-old rice stir-fried with eggs, peas and spring onions. Quick, cheap and good for a carb-heavy training day.",
+    "category": "lunch",
+    "emoji": "🍚",
+    "calories": 450, "protein": 20, "carbs": 60, "fat": 14,
+    "prepMinutes": 15, "servings": 1,
+    "tags": ["quick", "budget", "bulking"],
+    "ingredients": [
+      "1.5 cups (250 g) cooked, cooled rice",
+      "2 eggs",
+      "1/2 cup frozen peas and carrots",
+      "2 spring onions, sliced",
+      "1 tbsp soy sauce",
+      "1 tsp sesame or vegetable oil"
+    ],
+    "steps": [
+      "Heat the oil in a wok over high heat and scramble the eggs, then push them aside.",
+      "Add the peas and carrots and stir-fry for 2 minutes.",
+      "Add the rice, breaking up clumps, and fry for 3 minutes.",
+      "Stir in the soy sauce and spring onions and toss everything together."
+    ]
+  },
+  {
+    "slug": "baked-salmon-greens",
+    "title": "Baked Salmon with Greens",
+    "description": "Oven-baked salmon with lemon and garlic on steamed greens. Rich in omega-3 fats, which suits recovery days.",
+    "category": "dinner",
+    "emoji": "🐟",
+    "calories": 480, "protein": 38, "carbs": 14, "fat": 30,
+    "prepMinutes": 25, "servings": 1,
+    "tags": ["high-protein", "recovery"],
+    "ingredients": [
+      "1 salmon fillet (150 g)",
+      "1 cup broccoli or green beans",
+      "1 handful of spinach",
+      "1 garlic clove, minced",
+      "1/2 lemon",
+      "1 tsp olive oil",
+      "Salt and black pepper"
+    ],
+    "steps": [
+      "Heat the oven to 200 C. Place the salmon on a lined tray and rub with the oil, garlic, salt and pepper.",
+      "Top with lemon slices and bake for 12 to 15 minutes until it flakes easily.",
+      "Steam the broccoli for 5 minutes and wilt the spinach in the hot pan.",
+      "Serve the salmon on the greens with a squeeze of lemon."
+    ]
+  },
+  {
+    "slug": "turkey-meatballs-zoodles",
+    "title": "Turkey Meatballs with Zucchini Noodles",
+    "description": "Lean turkey meatballs in tomato sauce over spiralised zucchini. All the comfort of pasta night with far fewer calories.",
+    "category": "dinner",
+    "emoji": "🍝",
+    "calories": 380, "protein": 36, "carbs": 18, "fat": 18,
+    "prepMinutes": 30, "servings": 2,
+    "tags": ["high-protein", "weight-loss", "low-calorie"],
+    "ingredients": [
+      "300 g minced turkey",
+      "1 egg",
+      "2 tbsp breadcrumbs or oat flour",
+      "1 tsp Italian herbs and 1 garlic clove, minced",
+      "1 cup tomato passata",
+      "2 medium zucchini, spiralised",
+      "1 tsp olive oil",
+      "Salt and pepper"
+    ],
+    "steps": [
+      "Mix the turkey, egg, breadcrumbs, herbs, garlic, salt and pepper and roll into 12 balls.",
+      "Brown the meatballs in the oil for 5 minutes, then pour in the passata.",
+      "Cover and simmer for 12 minutes until cooked through.",
+      "Briefly toss the zucchini noodles in a hot pan for 2 minutes and top with the meatballs and sauce."
+    ]
+  },
+  {
+    "slug": "tofu-vegetable-stir-fry",
+    "title": "Tofu Vegetable Stir-Fry",
+    "description": "Crispy tofu with broccoli, peppers and a ginger-soy glaze. A fast plant-based dinner with plenty of protein.",
+    "category": "dinner",
+    "emoji": "🥦",
+    "calories": 360, "protein": 22, "carbs": 32, "fat": 16,
+    "prepMinutes": 20, "servings": 1,
+    "tags": ["vegetarian", "high-protein", "quick", "low-calorie"],
+    "ingredients": [
+      "150 g firm tofu, pressed and cubed",
+      "1 cup broccoli florets",
+      "1/2 red pepper, sliced",
+      "1 garlic clove and 1 cm ginger, grated",
+      "1 tbsp soy sauce",
+      "1 tsp honey or maple syrup",
+      "1 tsp cornflour",
+      "1 tsp oil"
+    ],
+    "steps": [
+      "Toss the tofu in the cornflour and fry in the oil for 6 to 8 minutes until crisp. Set aside.",
+      "Stir-fry the broccoli and pepper for 4 minutes.",
+      "Add the garlic, ginger, soy sauce, honey and a splash of water and bubble for 1 minute.",
+      "Return the tofu to the pan and toss to coat."
+    ]
+  },
+  {
+    "slug": "rajma-rice-bowl",
+    "title": "Rajma Rice Bowl",
+    "description": "Slow-simmered kidney beans in a spiced tomato gravy over rice. Cheap, filling and great for gaining weight.",
+    "category": "dinner",
+    "emoji": "🫘",
+    "calories": 490, "protein": 19, "carbs": 84, "fat": 9,
+    "prepMinutes": 40, "servings": 2,
+    "tags": ["vegetarian", "budget", "bulking"],
+    "ingredients": [
+      "1 can (400 g) kidney beans, drained, or 1 cup cooked rajma",
+      "1 cup cooked basmati rice per serving",
+      "1 onion and 2 tomatoes, chopped",
+      "2 garlic cloves and 1 cm ginger, grated",
+      "1 tsp oil",
+      "1 tsp rajma masala or garam masala, 1/2 tsp chilli powder, 1/2 tsp turmeric",
+      "Fresh coriander and salt"
+    ],
+    "steps": [
+      "Fry the onion in the oil until golden, then add the garlic, ginger and spices.",
+      "Add the tomatoes and cook for 8 minutes until the oil separates.",
+      "Add the beans and 200 ml water, mash a few beans against the pan and simmer for 20 minutes.",
+      "Serve over the rice with coriander."
+    ]
+  },
+  {
+    "slug": "ginger-chicken-soup",
+    "title": "Ginger Chicken Soup",
+    "description": "A clear, warming broth with shredded chicken, ginger and vegetables. Gentle on the stomach when you are run down.",
+    "category": "dinner",
+    "emoji": "🍜",
+    "calories": 280, "protein": 28, "carbs": 20, "fat": 10,
+    "prepMinutes": 40, "servings": 2,
+    "tags": ["recovery", "high-protein", "low-calorie"],
+    "ingredients": [
+      "2 chicken thighs or 200 g chicken breast",
+      "1 litre chicken or vegetable stock",
+      "3 cm fresh ginger, sliced",
+      "2 carrots and 1 celery stick, sliced",
+      "2 garlic cloves, crushed",
+      "1 spring onion and a few coriander leaves",
+      "Salt and black pepper"
+    ],
+    "steps": [
+      "Bring the stock, ginger, garlic and chicken to a gentle simmer and cook for 20 minutes.",
+      "Lift out the chicken, shred it and set aside.",
+      "Add the carrots and celery to the broth and simmer for 10 minutes.",
+      "Return the chicken, season, and serve with spring onion and coriander."
+    ]
+  },
+  {
+    "slug": "sweet-potato-black-bean-tacos",
+    "title": "Sweet Potato Black Bean Tacos",
+    "description": "Roasted sweet potato and black beans in warm tortillas with lime and yogurt. Filling, colourful and meat-free.",
+    "category": "dinner",
+    "emoji": "🌮",
+    "calories": 460, "protein": 16, "carbs": 72, "fat": 12,
+    "prepMinutes": 30, "servings": 2,
+    "tags": ["vegetarian", "budget", "bulking"],
+    "ingredients": [
+      "1 large sweet potato, cut into small cubes",
+      "1 can (240 g) black beans, drained",
+      "4 small corn or wheat tortillas",
+      "1 tsp olive oil, 1/2 tsp cumin, 1/2 tsp smoked paprika",
+      "2 tbsp plain yogurt",
+      "Juice of 1 lime",
+      "A handful of coriander and shredded cabbage"
+    ],
+    "steps": [
+      "Heat the oven to 210 C. Toss the sweet potato with the oil and spices and roast for 20 minutes.",
+      "Warm the black beans in a small pan with a splash of water.",
+      "Warm the tortillas in a dry pan.",
+      "Fill with the sweet potato and beans, then top with yogurt, lime, cabbage and coriander."
+    ]
+  }
+]
