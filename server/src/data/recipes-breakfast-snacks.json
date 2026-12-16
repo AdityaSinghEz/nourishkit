@@ -1,0 +1,227 @@
+[
+  {
+    "slug": "protein-oats-bowl",
+    "title": "Protein Oats Bowl",
+    "description": "Creamy rolled oats stirred with protein powder, banana and peanut butter. A filling start that keeps you full until lunch.",
+    "category": "breakfast",
+    "emoji": "🥣",
+    "calories": 420, "protein": 32, "carbs": 52, "fat": 9,
+    "prepMinutes": 10, "servings": 1,
+    "tags": ["high-protein", "quick", "budget"],
+    "ingredients": [
+      "60 g rolled oats",
+      "1 scoop (30 g) whey or plant protein powder",
+      "250 ml milk or soy milk",
+      "1 small banana, sliced",
+      "1 tbsp peanut butter",
+      "A pinch of cinnamon"
+    ],
+    "steps": [
+      "Simmer the oats with the milk for 4 to 5 minutes, stirring, until thick.",
+      "Take the pan off the heat and let it cool for a minute, then stir in the protein powder so it does not clump.",
+      "Pour into a bowl and top with banana, peanut butter and cinnamon."
+    ]
+  },
+  {
+    "slug": "veggie-egg-scramble",
+    "title": "Veggie Egg Scramble",
+    "description": "Soft eggs scrambled with spinach, tomato and onion. Fast, high in protein and light on carbs.",
+    "category": "breakfast",
+    "emoji": "🍳",
+    "calories": 310, "protein": 24, "carbs": 9, "fat": 20,
+    "prepMinutes": 10, "servings": 1,
+    "tags": ["high-protein", "low-calorie", "quick", "vegetarian"],
+    "ingredients": [
+      "3 eggs",
+      "1 handful of fresh spinach",
+      "1 small tomato, chopped",
+      "1/4 onion, finely chopped",
+      "1 tsp olive oil",
+      "Salt and black pepper"
+    ],
+    "steps": [
+      "Heat the oil and cook the onion for 2 minutes until soft.",
+      "Add the tomato and spinach and cook until the spinach wilts.",
+      "Beat the eggs with salt and pepper, pour them in and stir gently until just set."
+    ]
+  },
+  {
+    "slug": "greek-yogurt-berry-parfait",
+    "title": "Greek Yogurt Berry Parfait",
+    "description": "Layers of thick yogurt, berries and crunchy oats. Tastes like dessert but works as a high-protein breakfast.",
+    "category": "breakfast",
+    "emoji": "🍓",
+    "calories": 280, "protein": 22, "carbs": 34, "fat": 6,
+    "prepMinutes": 5, "servings": 1,
+    "tags": ["high-protein", "weight-loss", "quick", "vegetarian"],
+    "ingredients": [
+      "200 g low-fat Greek yogurt",
+      "100 g mixed berries",
+      "2 tbsp rolled oats or low-sugar granola",
+      "1 tsp honey",
+      "1 tsp chia seeds"
+    ],
+    "steps": [
+      "Spoon half the yogurt into a glass.",
+      "Add half the berries and oats, then repeat the layers.",
+      "Finish with honey and chia seeds."
+    ]
+  },
+  {
+    "slug": "banana-peanut-butter-toast",
+    "title": "Banana Peanut Butter Toast",
+    "description": "Wholegrain toast with peanut butter and banana. Cheap, quick and a good calorie boost on training days.",
+    "category": "breakfast",
+    "emoji": "🍌",
+    "calories": 400, "protein": 14, "carbs": 52, "fat": 15,
+    "prepMinutes": 5, "servings": 1,
+    "tags": ["bulking", "quick", "budget", "vegetarian"],
+    "ingredients": [
+      "2 slices wholegrain bread",
+      "2 tbsp peanut butter",
+      "1 banana, sliced",
+      "1 tsp honey",
+      "A pinch of salt"
+    ],
+    "steps": [
+      "Toast the bread until golden.",
+      "Spread the peanut butter on both slices while they are warm.",
+      "Layer the banana on top and finish with honey and a pinch of salt."
+    ]
+  },
+  {
+    "slug": "moong-dal-chilla",
+    "title": "Moong Dal Chilla",
+    "description": "Savoury lentil pancakes with onion, green chilli and coriander. Plant protein for very little money.",
+    "category": "breakfast",
+    "emoji": "🥞",
+    "calories": 260, "protein": 16, "carbs": 36, "fat": 6,
+    "prepMinutes": 20, "servings": 2,
+    "tags": ["high-protein", "vegetarian", "budget", "low-calorie"],
+    "ingredients": [
+      "1 cup (200 g) split yellow moong dal, soaked for 3 hours",
+      "1 small onion, finely chopped",
+      "1 green chilli, chopped",
+      "2 tbsp chopped coriander",
+      "1/2 tsp grated ginger",
+      "1 tsp oil for cooking",
+      "Salt to taste"
+    ],
+    "steps": [
+      "Drain the dal and blend it with a little water into a smooth, pourable batter.",
+      "Stir in the onion, chilli, coriander, ginger and salt.",
+      "Pour a ladle of batter onto a hot, lightly oiled pan and spread it thin.",
+      "Cook 2 minutes per side until golden and serve with mint chutney or yogurt."
+    ]
+  },
+  {
+    "slug": "overnight-chia-pudding",
+    "title": "Overnight Chia Pudding",
+    "description": "Chia seeds soaked in coconut milk overnight. Prepare it in 5 minutes the evening before and grab it on the way out.",
+    "category": "breakfast",
+    "emoji": "🥥",
+    "calories": 330, "protein": 11, "carbs": 34, "fat": 17,
+    "prepMinutes": 5, "servings": 1,
+    "tags": ["vegetarian", "quick", "weight-loss"],
+    "ingredients": [
+      "3 tbsp chia seeds",
+      "200 ml light coconut milk",
+      "1 tsp maple syrup or honey",
+      "1/2 tsp vanilla extract",
+      "50 g chopped mango or berries"
+    ],
+    "steps": [
+      "Stir the chia seeds, coconut milk, sweetener and vanilla in a jar.",
+      "Wait 5 minutes, stir again to break up lumps, then refrigerate overnight.",
+      "Top with the fruit in the morning."
+    ]
+  },
+  {
+    "slug": "roasted-chickpeas",
+    "title": "Crunchy Roasted Chickpeas",
+    "description": "Oven-roasted chickpeas with smoked paprika and cumin. A salty crunchy snack with real protein and fibre.",
+    "category": "snack",
+    "emoji": "🫘",
+    "calories": 180, "protein": 9, "carbs": 27, "fat": 4,
+    "prepMinutes": 35, "servings": 2,
+    "tags": ["healthy-snack", "vegetarian", "budget", "low-calorie"],
+    "ingredients": [
+      "1 can (400 g) chickpeas, drained and rinsed",
+      "1 tsp olive oil",
+      "1/2 tsp smoked paprika",
+      "1/2 tsp ground cumin",
+      "1/4 tsp salt"
+    ],
+    "steps": [
+      "Heat the oven to 200 C. Dry the chickpeas very well with a clean towel.",
+      "Toss them with the oil and spices on a baking tray.",
+      "Roast for 25 to 30 minutes, shaking the tray halfway, until crisp."
+    ]
+  },
+  {
+    "slug": "apple-peanut-butter-slices",
+    "title": "Apple Peanut Butter Slices",
+    "description": "Crisp apple wheels with peanut butter, seeds and a sprinkle of cinnamon. Ready in five minutes.",
+    "category": "snack",
+    "emoji": "🍎",
+    "calories": 220, "protein": 6, "carbs": 27, "fat": 10,
+    "prepMinutes": 5, "servings": 1,
+    "tags": ["healthy-snack", "vegetarian", "quick"],
+    "ingredients": [
+      "1 large apple, cored and sliced into rings",
+      "1 tbsp natural peanut butter",
+      "1 tsp pumpkin or sunflower seeds",
+      "A pinch of cinnamon"
+    ],
+    "steps": [
+      "Slice the apple into rings and remove the seeds.",
+      "Spread the peanut butter over the slices.",
+      "Sprinkle with the seeds and cinnamon."
+    ]
+  },
+  {
+    "slug": "cottage-cheese-cucumber-bites",
+    "title": "Cottage Cheese Cucumber Bites",
+    "description": "Cucumber rounds topped with seasoned cottage cheese. Light, cool and surprisingly high in protein.",
+    "category": "snack",
+    "emoji": "🥒",
+    "calories": 140, "protein": 14, "carbs": 6, "fat": 7,
+    "prepMinutes": 5, "servings": 1,
+    "tags": ["high-protein", "low-calorie", "healthy-snack", "vegetarian", "quick"],
+    "ingredients": [
+      "1 medium cucumber, cut into thick rounds",
+      "100 g cottage cheese",
+      "1/2 tsp lemon juice",
+      "1/4 tsp black pepper",
+      "1 tsp chopped dill or mint"
+    ],
+    "steps": [
+      "Mix the cottage cheese with the lemon juice, pepper and herbs.",
+      "Spoon a small mound onto each cucumber round.",
+      "Chill for 10 minutes if you have time, then serve."
+    ]
+  },
+  {
+    "slug": "trail-mix-energy-bites",
+    "title": "Oat and Date Energy Bites",
+    "description": "No-bake balls of oats, dates, nuts and cocoa. Make a batch on Sunday and snack on them all week.",
+    "category": "snack",
+    "emoji": "🍯",
+    "calories": 240, "protein": 7, "carbs": 26, "fat": 12,
+    "prepMinutes": 15, "servings": 4,
+    "tags": ["bulking", "healthy-snack", "vegetarian"],
+    "ingredients": [
+      "1 cup (90 g) rolled oats",
+      "8 soft dates, pitted",
+      "3 tbsp almond or peanut butter",
+      "2 tbsp cocoa powder",
+      "2 tbsp chopped almonds",
+      "1 tbsp milk, if the mixture is dry"
+    ],
+    "steps": [
+      "Blend the dates, nut butter and cocoa into a sticky paste.",
+      "Mix in the oats and almonds, adding a splash of milk if needed.",
+      "Roll into 12 balls and chill for 20 minutes. Keep in the fridge for up to a week."
+    ]
+  }
+]
