@@ -1,108 +1,121 @@
-# 🥗 NourishKit — Recipe App
+# 🥗 NourishKit
 
-A modern, goal-based recipe discovery app built from scratch as a learning project — progressing from vanilla HTML/CSS/JS to a full MERN stack application.
+A goal-based recipe app. Instead of browsing generic recipes, users filter by what they want to achieve (high protein, weight loss, bulking, quick meals, budget and more), search within those goals, create an account and save favourites.
 
-## 🎯 About
+**Stack:** React + Vite · Express · SQLite · JSON Web Token (JWT) authentication · bcrypt
 
-NourishKit helps users find recipes based on their personal goals — whether that's building muscle, losing weight, recovering from illness, or just eating on a budget. Instead of generic recipe browsing, users filter by **intent**.
+## Features
 
-## ✨ Features
+- Goal-based filtering that works together with real-time search
+- Calories, protein and prep time on every recipe card
+- Accounts: register and log in, with passwords hashed using bcrypt
+- JWT-based sessions with a configurable expiry
+- Per-user favourites stored in the database
+- Recipes seeded into SQLite on every server start (matched by slug and updated in place, so favourites are kept)
+- Responsive layout for mobile, tablet and desktop
 
-### Current (Phase 1 & 2 — Vanilla JS)
-- 🏡 **Landing page** with hero section and live search
-- 🎯 **Smart goal-based filtering** — High Protein, Weight Loss, Bulking, Healthy Snacks, Recovery, Low Calorie, Vegetarian, Quick Meals, Budget
-- 🔍 **Real-time search** that works in combination with active filters
-- 🍽️ **Dynamic recipe card grid** rendered from a structured data source
-- 📊 Calorie, protein, and prep time info on every recipe
-- ❤️ **Favourites system** with `localStorage` persistence (survives page refresh)
-- 🗂️ **Category browsing** (Breakfast, Lunch, Dinner, Snacks, Smoothies, Desserts)
-- 📱 **Fully responsive** — mobile, tablet, and desktop layouts
-- 🎨 Custom design system with CSS variables, Playfair Display + DM Sans typography
+## Tech stack
 
-### In Progress (Phase 3 — React)
-- ⚛️ Component-based rewrite using React + Vite
-- 🔄 State-driven filtering and search (`useState`)
-- 🧭 React Router for recipe detail pages
+| Layer | Technology |
+|---|---|
+| Frontend | React, Vite |
+| Backend | Node.js 20+, Express 4 |
+| Database | SQLite via `better-sqlite3` |
+| Authentication and security | `jsonwebtoken`, `bcryptjs`, `helmet`, `cors`, rate limiting on login and register |
+| Tests | Node's built-in test runner, `supertest` |
 
-### Planned
-- 🟢 **Node.js + Express** REST API
-- 🍃 **MongoDB** database for recipes and users
-- 🔐 **Authentication** (JWT) with protected routes and per-user favourites
-- 📈 Real nutrition data via external API (Nutritionix/USDA)
-- 🤖 AI-powered recipe suggestions
-- 📅 Saved meal plans
-- ☁️ Deployment (Vercel + Render + MongoDB Atlas)
-
-## 🛠️ Tech Stack
-
-**Frontend**
-- HTML5, CSS3, Vanilla JavaScript (ES6+)
-- React + Vite
-- React Router
-
-**Backend** *(planned)*
-- Node.js, Express
-- MongoDB, Mongoose
-- JWT, bcrypt
-
-**External APIs** *(planned)*
-- Nutritionix / USDA FoodData Central
-- Anthropic API (AI suggestions)
-
-**Tooling**
-- Git & GitHub
-- npm
-
-## 📁 Project Structure
+## Project structure
 
 ```
-recipe-app/
-├── css/
-│   └── style.css
-├── js/
-│   ├── recipes.js      # recipe data
-│   └── app.js           # rendering, filtering, search, favourites
-├── images/
-└── index.html
+nourishkit/
+├── client/          React app (Vite)
+├── server/
+│   └── src/
+│       ├── index.js     Starts the server, opens the database, seeds recipes
+│       ├── app.js       Express application
+│       ├── config.js    Reads environment variables, applies safe defaults
+│       └── db/          Database setup and seed data
+└── package.json     Root scripts that run server and client together
 ```
 
-## 🚀 Getting Started
+## Getting started
 
-Clone the repo and open `index.html` directly in your browser — no build step required for the vanilla version.
+Requires Node.js 20 or later.
 
 ```bash
 git clone https://github.com/AdityaSinghEz/nourishkit.git
 cd nourishkit
+npm run install:all    # installs root, server and client dependencies
+npm run dev            # starts the server and the client together
 ```
 
-## 📖 What I Learned
+- Server (application programming interface): http://localhost:4000
+- Client: http://localhost:5173
 
-This project was built incrementally to genuinely understand each layer of modern web development rather than copying tutorials:
+The server creates and seeds `server/data/nourishkit.db` automatically on first start.
 
-- Semantic HTML structure and accessibility basics
-- CSS Grid, Flexbox, custom properties, and responsive design
-- DOM manipulation, event delegation, and `localStorage`
-- Designing a data model (`tags`, `calories`, `protein`) that scales cleanly from a JS array → MongoDB collection
-- Writing reusable filter logic that works identically across plain JS and React
+## Scripts
 
-## 🗺️ Roadmap
+Run from the repository root.
 
-- [x] Static HTML/CSS UI
-- [x] Vanilla JS filtering, search, favourites
-- [ ] React component rewrite
-- [ ] React Router + detail page
-- [ ] Express + MongoDB backend
-- [ ] Authentication
-- [ ] Nutrition API integration
-- [ ] AI recipe suggestions
-- [ ] Deployment
+| Script | What it does |
+|---|---|
+| `npm run install:all` | Installs dependencies for root, server and client |
+| `npm run dev` | Runs server and client together with auto-reload |
+| `npm run dev:server` | Runs only the server |
+| `npm run dev:client` | Runs only the client |
+| `npm run seed` | Seeds or updates the recipes in the database |
+| `npm test` | Runs the server tests, then the client tests |
+| `npm run build` | Builds the client for production |
 
-## 👤 Author
+## Environment variables
 
-**Aditya Singh**
-- GitHub: [@AdityaSinghEz](https://github.com/AdityaSinghEz)
-- LinkedIn: [aditya-singh-a72723327](https://linkedin.com/in/aditya-singh-a72723327)
+All variables are optional in development.
 
----
+| Variable | Default | Purpose |
+|---|---|---|
+| `PORT` | `4000` | Port the server listens on |
+| `DB_PATH` | `server/data/nourishkit.db` | Location of the SQLite database file |
+| `JWT_SECRET` | development-only value | Secret used to sign tokens. **Required when `NODE_ENV=production`**; the server refuses to start without it |
+| `JWT_EXPIRES_IN` | `7d` | How long a login token stays valid |
+| `CLIENT_ORIGIN` | `http://localhost:5173` | Allowed browser origins for cross-origin requests, comma-separated |
+| `STATIC_DIR` | `client/dist` | If this folder exists, the server also serves the built React app from it |
 
-*Built as a hands-on learning project — HTML/CSS/JS → React → Node/Express → MongoDB → Deployment.*
+## Security
+
+- Passwords are hashed with bcrypt (10 rounds) and are never stored in plain text
+- Login and register are limited to 20 requests per 15 minutes per IP address to slow down password guessing
+- `helmet` sets security headers, and cross-origin requests are limited to the origins in `CLIENT_ORIGIN`
+- The server will not start in production without a real `JWT_SECRET`
+
+## Production build
+
+```bash
+npm run build
+NODE_ENV=production JWT_SECRET=<a long random string> npm start --prefix server
+```
+
+With a built `client/dist` present, the server serves both the interface and the application programming interface from one port.
+
+## Tests
+
+```bash
+npm test
+```
+
+Server tests use Node's built-in test runner with `supertest`, running against an in-memory database. They cover areas such as favourites, cascade deletes and syncing.
+
+## Ideas for later
+
+- Real nutrition data from an external service
+- AI-powered recipe suggestions
+- Saved meal plans
+- Deployment
+
+## License
+
+MIT, see [LICENSE](LICENSE).
+
+## Author
+
+Aditya Singh · [GitHub](https://github.com/AdityaSinghEz) · [LinkedIn](https://linkedin.com/in/aditya-singh-a72723327)
