@@ -1,0 +1,17 @@
+# Render Blueprint: one web service that serves the API and the built React app.
+# See docs/deployment.md. Note that the free plan has a temporary disk.
+services:
+  - type: web
+    name: nourishkit
+    runtime: node
+    plan: free
+    buildCommand: npm install --prefix client --include=dev && npm run build --prefix client && npm install --prefix server
+    startCommand: npm start --prefix server
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_VERSION
+        value: "22"
+      - key: NODE_ENV
+        value: production
+      - key: JWT_SECRET
+        generateValue: true
