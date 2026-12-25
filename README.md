@@ -1,121 +1,110 @@
-# 🥗 NourishKit
+# NourishKit
 
-A goal-based recipe app. Instead of browsing generic recipes, users filter by what they want to achieve (high protein, weight loss, bulking, quick meals, budget and more), search within those goals, create an account and save favourites.
+Find recipes by what you want from your meal: **high protein, low calorie, vegetarian, quick, budget**. A full-stack app with a React front end, an Express API and a SQLite database.
 
-**Stack:** React + Vite · Express · SQLite · JSON Web Token (JWT) authentication · bcrypt
+![Home page](docs/screenshots/home.png)
 
 ## Features
 
-- Goal-based filtering that works together with real-time search
-- Calories, protein and prep time on every recipe card
-- Accounts: register and log in, with passwords hashed using bcrypt
-- JWT-based sessions with a configurable expiry
-- Per-user favourites stored in the database
-- Recipes seeded into SQLite on every server start (matched by slug and updated in place, so favourites are kept)
-- Responsive layout for mobile, tablet and desktop
+- 30 recipes with calories, protein, carbs, fat, prep time, ingredients and steps
+- Goal filters that combine (for example *High Protein* + *Vegetarian* shows only recipes with both)
+- Search, sort and pagination, with the filters kept in the URL so a link can be shared
+- Recipe pages with a nutrition panel, a tick-off ingredient list and related recipes
+- Favourites that work **without an account** (saved in the browser) and sync to your account when you sign in
+- Accounts with hashed passwords and signed login tokens
+- Loading, empty and error states on every screen, and a layout that works down to phone width
+
+| Filtered recipes | Recipe page |
+| --- | --- |
+| ![Recipes](docs/screenshots/recipes.png) | ![Recipe detail](docs/screenshots/recipe-detail.png) |
 
 ## Tech stack
 
-| Layer | Technology |
-|---|---|
-| Frontend | React, Vite |
-| Backend | Node.js 20+, Express 4 |
-| Database | SQLite via `better-sqlite3` |
-| Authentication and security | `jsonwebtoken`, `bcryptjs`, `helmet`, `cors`, rate limiting on login and register |
-| Tests | Node's built-in test runner, `supertest` |
+| Part | Tools |
+| --- | --- |
+| Client | React 18, Vite, React Router, Vitest, Testing Library |
+| Server | Node.js (ES modules), Express, better-sqlite3, bcryptjs, jsonwebtoken, helmet, cors |
+| Database | SQLite (one file, no setup, foreign keys and constraints enforced) |
+| Tests | `node:test` + supertest for the API, Vitest for the client |
+| CI | GitHub Actions for the server and the client |
+
+## Run it locally
+
+You need Node.js 20.19 or newer (or 22.12+).
+
+```bash
+npm run install:all      # installs server and client dependencies
+npm run seed             # creates the database and loads the 30 recipes
+npm run dev              # API on :4000, React app on :5173
+```
+
+Open <http://localhost:5173>. The server also seeds the database on start, so `npm run seed` is optional.
+
+Optional: copy `server/.env.example` to `server/.env` to change the port or the token secret.
+
+### Other commands
+
+| Command | What it does |
+| --- | --- |
+| `npm test` | Runs the server tests and the client tests |
+| `npm run build` | Builds the React app into `client/dist` |
+| `npm start --prefix server` | Starts the API, and serves `client/dist` if it exists |
+| `npm run seed -- --reset` | Wipes the recipes and loads them again |
 
 ## Project structure
 
 ```
-nourishkit/
-├── client/          React app (Vite)
-├── server/
-│   └── src/
-│       ├── index.js     Starts the server, opens the database, seeds recipes
-│       ├── app.js       Express application
-│       ├── config.js    Reads environment variables, applies safe defaults
-│       └── db/          Database setup and seed data
-└── package.json     Root scripts that run server and client together
+server/
+  src/
+    app.js              builds the Express app (database is passed in, which makes testing easy)
+    routes/             HTTP layer: recipes, tags, auth, favourites, health
+    repositories/       all SQL lives here
+    services/           business logic (registration, login, tokens)
+    middleware/         auth, validation, rate limiting, error handling
+    db/                 schema.sql, connection, seed script
+    data/               the recipes as JSON
+  tests/                API tests against an in-memory database
+client/
+  src/
+    pages/              one component per route
+    components/         reusable UI pieces
+    context/            auth and favourites state
+    api/                fetch wrappers for the API
+    hooks/              debounce, data fetching, page titles
+docs/                   database design, API reference, deployment
 ```
 
-## Getting started
+## How it works
 
-Requires Node.js 20 or later.
+- **Layers.** Routes only handle HTTP, repositories only run SQL, and services hold the rules in between. `createApp({ db, config })` receives its database as an argument, so the tests run the real app against a temporary in-memory database.
+- **Database.** Users, recipes, tags and favourites are related tables, with a many-to-many table for recipe tags. The reasoning, and the query that finds recipes matching *all* selected tags, are explained in [docs/database.md](docs/database.md).
+- **Guest favourites.** Logged-out favourites are stored in `localStorage`. On login the client sends them to `POST /api/favourites/sync`, the server merges them into the account, and the browser copy is cleared.
+- **Security.** Parameterised SQL everywhere, bcrypt password hashes, a rate limit on login and register, `helmet` headers, a 10 KB body limit, and identical error messages for a wrong password and an unknown email.
 
-```bash
-git clone https://github.com/AdityaSinghEz/nourishkit.git
-cd nourishkit
-npm run install:all    # installs root, server and client dependencies
-npm run dev            # starts the server and the client together
-```
+## Documentation
 
-- Server (application programming interface): http://localhost:4000
-- Client: http://localhost:5173
+- [Database design](docs/database.md)
+- [API reference](docs/api.md)
+- [Deployment](docs/deployment.md)
 
-The server creates and seeds `server/data/nourishkit.db` automatically on first start.
+## Known limitations
 
-## Scripts
+- Nutrition values are **estimates** for the portions described, not medical or dietary advice.
+- The login token is kept in `localStorage`, which is simple but readable by any script on the page. A production app handling sensitive data would use an `HttpOnly` cookie instead.
+- SQLite on a free hosting plan sits on a temporary disk: recipes reseed on every start, but accounts and favourites can be lost on redeploy. See [docs/deployment.md](docs/deployment.md).
+- Recipes cannot be created from the UI. They come from `server/src/data`.
 
-Run from the repository root.
+## Ideas for next steps
 
-| Script | What it does |
-|---|---|
-| `npm run install:all` | Installs dependencies for root, server and client |
-| `npm run dev` | Runs server and client together with auto-reload |
-| `npm run dev:server` | Runs only the server |
-| `npm run dev:client` | Runs only the client |
-| `npm run seed` | Seeds or updates the recipes in the database |
-| `npm test` | Runs the server tests, then the client tests |
-| `npm run build` | Builds the client for production |
-
-## Environment variables
-
-All variables are optional in development.
-
-| Variable | Default | Purpose |
-|---|---|---|
-| `PORT` | `4000` | Port the server listens on |
-| `DB_PATH` | `server/data/nourishkit.db` | Location of the SQLite database file |
-| `JWT_SECRET` | development-only value | Secret used to sign tokens. **Required when `NODE_ENV=production`**; the server refuses to start without it |
-| `JWT_EXPIRES_IN` | `7d` | How long a login token stays valid |
-| `CLIENT_ORIGIN` | `http://localhost:5173` | Allowed browser origins for cross-origin requests, comma-separated |
-| `STATIC_DIR` | `client/dist` | If this folder exists, the server also serves the built React app from it |
-
-## Security
-
-- Passwords are hashed with bcrypt (10 rounds) and are never stored in plain text
-- Login and register are limited to 20 requests per 15 minutes per IP address to slow down password guessing
-- `helmet` sets security headers, and cross-origin requests are limited to the origins in `CLIENT_ORIGIN`
-- The server will not start in production without a real `JWT_SECRET`
-
-## Production build
-
-```bash
-npm run build
-NODE_ENV=production JWT_SECRET=<a long random string> npm start --prefix server
-```
-
-With a built `client/dist` present, the server serves both the interface and the application programming interface from one port.
-
-## Tests
-
-```bash
-npm test
-```
-
-Server tests use Node's built-in test runner with `supertest`, running against an in-memory database. They cover areas such as favourites, cascade deletes and syncing.
-
-## Ideas for later
-
-- Real nutrition data from an external service
-- AI-powered recipe suggestions
-- Saved meal plans
-- Deployment
+- Recipe images
+- An admin screen to add recipes
+- Weekly meal planner and shopping list
+- Switch to PostgreSQL for persistent hosting
 
 ## License
 
-MIT, see [LICENSE](LICENSE).
+[MIT](LICENSE)
 
 ## Author
 
-Aditya Singh · [GitHub](https://github.com/AdityaSinghEz) · [LinkedIn](https://linkedin.com/in/aditya-singh-a72723327)
+Aditya Singh | [GitHub](https://github.com/AdityaSinghEz) | [LinkedIn](https://linkedin.com/in/aditya-singh-a72723327)
