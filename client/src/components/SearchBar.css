@@ -1,0 +1,16 @@
+.search-bar {
+  position: relative;
+}
+
+.search-bar-icon {
+  position: absolute;
+  top: 50%;
+  left: 0.9rem;
+  transform: translateY(-50%);
+  pointer-events: none;
+}
+
+/* Two classes so this wins over the generic .input padding regardless of load order. */
+.search-bar .search-bar-input {
+  padding-left: 2.6rem;
+}

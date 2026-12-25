@@ -1,0 +1,87 @@
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  border-bottom: 1px solid var(--color-border);
+  background: rgba(250, 248, 243, 0.92);
+  backdrop-filter: blur(8px);
+}
+
+.navbar-inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-3) var(--space-5);
+  padding-block: var(--space-3);
+}
+
+.navbar-brand {
+  color: var(--color-ink);
+  font-family: var(--font-display);
+  font-size: 1.4rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.navbar-links {
+  display: flex;
+  flex: 1;
+  gap: var(--space-1);
+}
+
+.nav-link {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  padding: 0.35rem 0.8rem;
+  border-radius: var(--radius-pill);
+  color: var(--color-muted);
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.nav-link:hover {
+  color: var(--color-ink);
+}
+
+.nav-link.is-active {
+  background: var(--color-brand-soft);
+  color: var(--color-brand-dark);
+}
+
+.navbar-badge {
+  min-width: 1.3rem;
+  padding: 0 0.35rem;
+  border-radius: var(--radius-pill);
+  background: var(--color-danger);
+  color: #fff;
+  font-size: 0.72rem;
+  line-height: 1.3rem;
+  text-align: center;
+}
+
+.navbar-account {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.navbar-account .btn {
+  padding: 0.4rem 1rem;
+}
+
+.navbar-greeting {
+  margin-right: var(--space-2);
+  font-weight: 700;
+}
+
+@media (max-width: 640px) {
+  .navbar-links {
+    order: 3;
+    flex-basis: 100%;
+  }
+
+  .navbar-account {
+    margin-left: auto;
+  }
+}
