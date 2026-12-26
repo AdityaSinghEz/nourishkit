@@ -2,6 +2,7 @@ import { useEffect, useRef, useState } from 'react';
 import { useSearchParams } from 'react-router-dom';
 import { fetchRecipes, fetchTags } from '../api/recipes.js';
 import FilterPills from '../components/FilterPills.jsx';
+import OnlineResults from '../components/OnlineResults.jsx';
 import Pagination from '../components/Pagination.jsx';
 import RecipeGrid from '../components/RecipeGrid.jsx';
 import SearchBar from '../components/SearchBar.jsx';
@@ -179,6 +180,8 @@ export default function Recipes() {
           <Pagination page={data.page} pageCount={data.pageCount} onChange={changePage} />
         </div>
       )}
+
+      <OnlineResults query={q} />
     </div>
   );
 }

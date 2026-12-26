@@ -69,6 +69,10 @@ Related recipes are the ones that share the most tags. Unknown slug: `404`.
 ### `GET /api/tags`
 Returns `{ "items": [{ "name": "vegetarian", "count": 23 }, ...] }`, most used first.
 
+## Online search
+
+`GET /api/discover?q=paneer` returns up to 6 recipes from Spoonacular: `id`, `title`, `image`, `minutes`, `calories`, `protein`, `url`. The query must be 2 to 60 characters. Each IP may make 10 requests per 15 minutes, and repeat searches are cached for an hour. Errors: `503` when no key is set or the daily quota is used up, `502` when Spoonacular cannot be reached.
+
 ## Authentication
 
 ### `POST /api/auth/register`

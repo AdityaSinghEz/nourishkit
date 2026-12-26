@@ -34,6 +34,9 @@ export function loadConfig(overrides = {}) {
     staticDir: process.env.STATIC_DIR ?? path.resolve(serverRoot, '..', 'client', 'dist'),
     // Login and register are limited per IP to slow down password guessing.
     authRateLimit: { windowMs: 15 * 60 * 1000, max: 20 },
+    // Optional: enables the "search online" feature.
+    spoonacularKey: process.env.SPOONACULAR_API_KEY ?? '',
+    discoverRateLimit: { windowMs: 15 * 60 * 1000, max: 10 },
     ...overrides,
   };
 }

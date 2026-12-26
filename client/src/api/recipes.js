@@ -10,6 +10,10 @@ export function fetchRecipe(slug, signal) {
   return request(`/api/recipes/${encodeURIComponent(slug)}`, { signal });
 }
 
+export function searchOnline(query) {
+  return request(`/api/discover${toQueryString({ q: query })}`);
+}
+
 export function fetchTags(signal) {
   return request('/api/tags', { signal });
 }

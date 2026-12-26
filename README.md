@@ -14,6 +14,7 @@ Find recipes by what you want from your meal: **high protein, low calorie, veget
 - Recipe pages with a nutrition panel, a tick-off ingredient list and related recipes
 - Favourites that work **without an account** (saved in the browser) and sync to your account when you sign in
 - Accounts with hashed passwords and signed login tokens
+- Optional online search for more recipes through the [spoonacular API](https://spoonacular.com/food-api), with the key kept on the server
 - Loading, empty and error states on every screen, and a layout that works down to phone width
 
 | Filtered recipes | Recipe page |
@@ -42,7 +43,7 @@ npm run dev              # API on :4000, React app on :5173
 
 Open <http://localhost:5173>. The server also seeds the database on start, so `npm run seed` is optional.
 
-Optional: copy `server/.env.example` to `server/.env` to change the port or the token secret.
+Optional: copy `server/.env.example` to `server/.env` to change the port or the token secret, or to add a `SPOONACULAR_API_KEY` for online search.
 
 ### Other commands
 
@@ -95,6 +96,7 @@ docs/                   database design, API reference, deployment
 - The login token is kept in `localStorage`, which is simple but readable by any script on the page. A production app handling sensitive data would use an `HttpOnly` cookie instead.
 - SQLite on a free hosting plan sits on a temporary disk: recipes reseed on every start, but accounts and favourites can be lost on redeploy. See [docs/deployment.md](docs/deployment.md).
 - Recipes cannot be created from the UI. They come from `server/src/data`.
+- Online search runs on a free API plan with a small daily limit. Its results link out, and the goal filters and favourites do not apply to them.
 
 ## Ideas for next steps
 
