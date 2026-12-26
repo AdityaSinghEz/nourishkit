@@ -1,5 +1,7 @@
 # NourishKit
 
+**[Live demo](https://nourishkit.onrender.com/)** (free hosting: the first load can take a minute, and accounts reset)
+
 Find recipes by what you want from your meal: **high protein, low calorie, vegetarian, quick, budget**. A full-stack app with a React front end, an Express API and a SQLite database.
 
 ![Home page](docs/screenshots/home.png)
